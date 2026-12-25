@@ -1,0 +1,18 @@
+name: Documentation · 文档改进
+description: Report missing, unclear, or broken documentation / 报告文档缺失、错误或失效链接
+title: "[Docs]: "
+labels: ["documentation"]
+body:
+  - type: input
+    id: path
+    attributes:
+      label: Document Path or URL · 文档路径或链接
+      placeholder: e.g. docs/01-architecture.md
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Issue & Suggestion · 问题描述与修改建议
+    validations:
+      required: true

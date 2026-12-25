@@ -1,0 +1,17 @@
+name: Question · 使用疑问
+description: Ask a question about usage, architecture, or building / 咨询使用、架构或构建问题
+title: "[Question]: "
+labels: ["question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your Question · 你的问题
+      placeholder: What would you like to know? / 请清晰描述你的疑问。
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context · 相关背景（可选）
+      placeholder: OS, version, or docs you already checked. / 系统、版本或已查阅过的文档。

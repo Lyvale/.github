@@ -1,0 +1,55 @@
+name: Bug Report · 缺陷报告
+description: Report a reproducible bug or crash / 报告可复现的缺陷或崩溃
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please do **not** report security vulnerabilities here. See [SECURITY.md](https://github.com/Lyvale/.github/blob/main/SECURITY.md).
+        请勿在此公开披露安全漏洞，详见安全政策。
+  - type: input
+    id: component
+    attributes:
+      label: Product / Module · 所属产品或模块
+      placeholder: e.g. Termis (玄驿) / zd-ipc
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version / Commit · 版本或 Commit
+      placeholder: e.g. v0.1.0 / abc1234
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: OS & Environment · 系统与环境
+      placeholder: e.g. Windows 11 24H2 x64 (Standard user)
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce · 复现步骤
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected vs Actual Behavior · 期望与实际结果
+      placeholder: |
+        Expected / 期望:
+        Actual / 实际:
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Screenshots · 日志或截图（请先脱敏）
+      render: text
